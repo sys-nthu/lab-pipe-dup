@@ -1,0 +1,9 @@
+6-pipe-ls-wc
+2-dup2
+5-redirect
+4-pipe-one-process
+7-pipe-parent-child
+3-copy
+1-dup
+8-pipe-chain
+*.dSYM
